@@ -4,11 +4,10 @@ HeliosGlobals will also have the capability to stop every function in the protoc
 
 HeliosGlobals governs the following parameters:
 
-globalAdmin - The Global Admin of the whole network. Has the power to switch off/on the functionality of entire protocol.
-
-governor - Governor address that has authority to adjust all of these parameters
+* globalAdmin - The Global Admin of the whole network. Has the power to switch off/on the functionality of entire protocol.
+* governor - Governor address that has authority to adjust all of these parameters
 
 HeliosGlobals also governs allowlisting for:
 
-Pool Delegates
-Pool Factories
+* Pool Delegates
+* Pool Factories
