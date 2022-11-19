@@ -5,7 +5,7 @@
 
 ### Core Concepts
 
-[Pools](https://github.com/groksmith/helios-contracts/wiki/Pools)
+* [Pools](https://github.com/groksmith/helios-contracts/wiki/Pools)
 
 ***
 
