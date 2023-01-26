@@ -14,4 +14,4 @@
 
 * [Helios Globals](https://github.com/groksmith/helios-contracts/wiki/HeliosGlobals)
 * [Pool Creation](https://github.com/groksmith/helios-contracts/wiki/Pool-Creation)
-* [FDT] (https://github.com/groksmith/helios-contracts/wiki/FundsDistributionToken-(FDT,-ERC2222))
+* [FDT](https://github.com/groksmith/helios-contracts/wiki/FundsDistributionToken-(FDT,-ERC2222))
