@@ -3,9 +3,8 @@
 * PoolLib: External library that performs calculations for Pool.
 * SafeMathInt: SafeMath library.
 * SafeMathUint: SafeMath library.
-* BasicFDT: Basic FDT implementation for revenue, abstract.
-* FDT: ERC-2222 token for distributing funds to token holders.
-* PoolFDT: Pool inheritance of ExtendedFDT.
+* BasicFDT: Basic FDT implementation for revenue, abstract (ERC-2222).
+* PoolFDT: Pool inheritance of BasicFDT.
 * LiquidityLocker: Holds custody of the liquidityAsset of a Pool.
 * LiquidityLockerFactory: Deploys LiquidityLockers.
 * HeliosGlobals: Central contract for managing allowlists (factories, pool delegates, calculators, assets) and general parameters for the protocol. Controlled by the governor.
@@ -16,7 +15,6 @@
 
 ### Tokens
 * liquidityAsset: ERC-20 contract of asset used as liquidity for Pools.
-* FDT: Funds Distribution Token - used to distributed gains to token holders.
 * PoolFDT: FDT issued to Pool Liquidity Providers to register gains from a Pool.
 * principalOut: Sum of all outstanding principal on Loans.
 * lockupPeriod: Unix timestamp during which withdrawal is not allowed.
