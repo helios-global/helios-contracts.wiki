@@ -6,6 +6,7 @@
 ### Core Concepts
 
 * [Pools](https://github.com/groksmith/helios-contracts/wiki/Pools)
+* [Lockers](https://github.com/groksmith/helios-contracts/wiki/Lockers)
 
 ***
 
