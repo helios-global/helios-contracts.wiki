@@ -16,6 +16,8 @@ Liquidity Providers are able to perform the following actions:
 * `withdrawFunds`: Claims interest earned to-date.
 * Other ERC20 functionality
 
+## Borrowers
+TBD
 
 ## Pool Delegates
 
