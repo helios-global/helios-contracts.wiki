@@ -6,9 +6,9 @@ Creating a Pool in Helios is a multi-step process, which requires the following 
 2. Deploy LiquidityLockerFactory
 3. `globals.setPoolDelegateAllowlist(address(poolDelegate), true);` - Validate PoolDelegate
 4. `globals.setValidPoolFactory(address(poolFactory), true);` - Validate PoolFactory
-5. `globals.setValidSubFactory(address(poolFactory), address(LiquidityLockerFactory), true)`
-3. `globals.setLiquidityAsset(address(ASSET), true)` - set allowed Liquidity Asset
-3. `poolFactory.setPoolFactoryAdmin(admin.address, true)` - set Pool Factory Admin
+5. `globals.setValidSubFactory(address(poolFactory), address(LiquidityLockerFactory), true)` - Validate SubFactory
+6. `globals.setLiquidityAsset(address(ASSET), true)` - set allowed Liquidity Asset
+7. `poolFactory.setPoolFactoryAdmin(admin.address, true)` - set Pool Factory Admin
 
 
 ### PoolDelegate Transactions
