@@ -18,6 +18,8 @@
 * `PoolFDT`: FDT issued to Pool Liquidity Providers to register gains from a Pool.
 * `principalOut`: Sum of all outstanding principal on Loans.
 * `lockupPeriod`: Unix timestamp during which withdrawal is not allowed.
+* `investmentPoolSize`: Total allowed liquidity amount for Pool
+* `minInvestmentAmount`: Min allowed investment by Liquidity Provider
 
 ### Helios Globals
 * `governor`: Governor is responsible for management of global Helios variables.
