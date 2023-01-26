@@ -12,6 +12,6 @@
 
 ### Smart Contracts
 
-* [Helios Globals](https://github.com/groksmith/helios-contracts/wiki/HeliosGlobals)
+* [Helios Globals](https://github.com/groksmith/helios-contracts/wiki/Helios-Globals)
 * [Pool Creation](https://github.com/groksmith/helios-contracts/wiki/Pool-Creation)
 * [FDT](https://github.com/groksmith/helios-contracts/wiki/FundsDistributionToken-(FDT,-ERC2222))
