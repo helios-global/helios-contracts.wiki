@@ -18,7 +18,7 @@ Liquidity Providers are able to perform the following actions:
 
 ## Borrowers
 Borrowers are able to perform the following actions:
-* `drawdown`: Get liquidity from pool
+* `drawdown`: Get funds from pool
 * `makePayment`: Make Payment to pool
 
 ## Pool Delegates
