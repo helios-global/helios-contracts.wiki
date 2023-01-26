@@ -7,16 +7,20 @@ FundsDistributionToken (FDT) is a smart contract that inherits the [ERC-20 token
 
 ERC-2222 functionality works in the following way:
 * A users claimable balance is defined by the following equation:
+
 `amt = pointsPerShare * tokenBal + pointsCorrection - withdrawnFunds`
 
 * Whenever a user increases their FDT balance (depositing, staking, minting etc.), the pointsCorrection of their account gets updated to:
 `pointsCorrection = pointsCorrection - pointsPerShare * balanceChange`
+
 This effectively removes their claim on all fundsToken that was present before they entered the contract.
 
 * Whenever the fundsToken balance increases, updateFundsReceived() gets called and the pointsPerShare increases according to this equation:
+
 `pointsPerShare = pointsPerShare + newlyAddedFunds / totalSupply`
 
 * Whenever a user claims rewards, withdrawFunds() gets called and their withdrawnFunds gets updated according to this equation:
+
 `claimableFunds = pointsPerShare * tokenBal + pointsCorrection - withdrawnFunds[msg.sender]`
 `withdrawnFunds[msg.sender] = withdrawnFunds[msg.sender] + claimableFunds`
 
