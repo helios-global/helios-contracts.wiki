@@ -28,3 +28,4 @@ Pool Delegates are in charge of managing the Pool's liquidity in a way that will
 Pool Delegates are able to perform the following actions (with the exception of claim, which can also be called by a Pool Admin):
 * `finalize`: Finalize Pool so LPs can deposit funds.
 * `deactivate`: Deactivates the Pool, permanently shutting it down.
+* `setBorrower`: Allow borrower drawdown and makePayment.
