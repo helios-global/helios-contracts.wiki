@@ -5,3 +5,7 @@ The Helios protocol considers Pool Delegates to be trusted actors. Pool Delegate
 
 ## Unit Testing
 The Helios protocol has extensive testing of all functionality.
+
+
+## External Smart Contract Audits
+TBD
