@@ -11,3 +11,5 @@ HeliosGlobals also governs allowlisting for:
 
 * Pool Delegates
 * Pool Factories
+* Liquidity Assets
+* Sub Factories
