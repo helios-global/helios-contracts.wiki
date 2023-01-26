@@ -16,8 +16,8 @@
 
 ### Tokens
 * liquidityAsset: ERC-20 contract of asset used as liquidity for Pools.
-* FDT: Funds Distribution Token - used to distributed gains/losses to token holders.
-* PoolFDT: FDT issued to Pool Liquidity Providers to register gains/losses from a Pool.
+* FDT: Funds Distribution Token - used to distributed gains to token holders.
+* PoolFDT: FDT issued to Pool Liquidity Providers to register gains from a Pool.
 * principalOut: Sum of all outstanding principal on Loans.
 * lockupPeriod: Unix timestamp during which withdrawal is not allowed.
 
