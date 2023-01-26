@@ -1,6 +1,6 @@
 ### Protocol
 * [Security](https://github.com/groksmith/helios-contracts/wiki/Security)
-
+* [Glossary](https://github.com/groksmith/helios-contracts/wiki/Glossary)
 ***
 
 ### Core Concepts
