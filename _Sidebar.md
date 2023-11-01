@@ -17,5 +17,5 @@
 * [FDT](https://github.com/groksmith/helios-contracts/wiki/FundsDistributionToken-(FDT,-ERC2222))
 
 ### Inspiration
-* [Maple Finance](https://github.com/maple-labs)
+* [Maple Finance](https://github.com/groksmith/helios-contracts/wiki/Inspired-by-Maple-Finance)
 
