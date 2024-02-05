@@ -17,7 +17,9 @@
 * `principalOut`: Sum of all outstanding principal on Pool.
 * `lockupPeriod`: Unix timestamp during which withdrawal is not allowed.
 * `investmentPoolSize`: Total allowed liquidity amount for Pool
-* `minInvestmentAmount`: Min allowed investment by Liquidity Provider
+* `minInvestmentAmount`: Min allowed investment by Liquidity Provider.
+* `totalDeposited`: Total ever minted tokens amount.
+* `poolInfo`: Keep general pool information.
 
 ### Helios Globals
 * `admin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol.
