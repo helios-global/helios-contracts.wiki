@@ -24,6 +24,6 @@
 ### Helios Globals
 * `admin`: Admin of the whole network, has the power to switch off/on the functionality of entire protocol.
 * `protocolPaused`: Switch to paused the functionality of the entire protocol.
-* `isValidLiquidityAsset`: Mapping of valid liquidityAssets.
-* `isValidPoolFactory`: Mapping of valid pool factories.
-* `validSubFactories`: Mapping of valid sub factories.
+* `isValidLiquidityAsset`: Mapping of valid Liquidity Assets.
+* `isValidPoolFactory`: Mapping of valid Pool Factories.
+* `isValidLiquidityLockerFactory`: Mapping of valid Liquidity Locker factories.
