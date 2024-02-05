@@ -1,7 +1,7 @@
 <details>
-  <summary>HeliosGlobals</summary>
+  <summary>HeliosGlobals.sol</summary>
 
-|    HeliosGlobals.sol     |
+|    HeliosGlobals     |
 | ------ |
 | `STATE`              |
 | - protocolPaused: bool |
@@ -25,4 +25,21 @@
 | + setLiquidityAsset(_asset: address, _valid: bool): external |
 | `MODIFIERS`          |
 | - onlyAdmin(): modifier |
+</details>
+
+<details>
+  <summary>LiquidityLockerFactory.sol</summary>
+
+| LiquidityLockerFactory |
+| ------ |
+| `STATE`              |
+| - owner: mapping(address => address) |
+| - isLocker: mapping(address => bool) |
+| `CONSTANTS`           |
+| - LIQ_LOCKER_FACTORY: uint8 |
+| `EVENTS`              |
+| - LiquidityLockerCreated(owner: address, liquidityLocker: address, liquidityAsset: address) |
+| `EXTERNALS`           |
+| + factoryType(): uint8 |
+| + CreateLiquidityLocker(_liquidityAsset: address): external returns (address liquidityLocker) |
 </details>
