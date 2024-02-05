@@ -8,7 +8,7 @@ Some concepts were borrowed from the the Maple Finance protocol (v1) ecosystem, 
 * [Liquidity Locker Factory](https://github.com/maple-labs/maple-core/blob/main/contracts/LiquidityLockerFactory.sol)
 
 
-We conducted a comprehensive analysis of the Maple protocol in light of the specific requirements of the Helios system, with a focus on the Funds Distribution System (FDS). Subsequently, we strategically selected and incorporated specific components from the Maple protocol (refer to the list below) into our system. During this process, we also identified noteworthy solutions, namely, the Liquidity Locker and Factory Mechanisms, and integrated them into our system, complementing the core Funds Distribution Technology (FDT).
+We conducted a comprehensive analysis of the Maple protocol in light of the specific requirements of the Helios system. Subsequently, we strategically selected and incorporated specific components from the Maple protocol (refer to the list below) into our system. During this process, we also identified noteworthy solutions, namely, the Liquidity Locker and Factory Mechanisms, and integrated them into our system.
 
 ## What's next:
 
