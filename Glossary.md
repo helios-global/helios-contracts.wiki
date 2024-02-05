@@ -12,7 +12,7 @@
 
 ## Terminology/Variables
 
-### Tokens
+### Pool
 * `liquidityAsset`: ERC-20 contract of asset used as liquidity for Pools.
 * `principalOut`: Sum of all outstanding principal on Pool.
 * `lockupPeriod`: Unix timestamp during which withdrawal is not allowed.
