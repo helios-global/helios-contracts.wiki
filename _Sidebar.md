@@ -16,7 +16,7 @@
 
 * [Helios Globals](https://github.com/groksmith/helios-contracts/wiki/Helios-Globals)
 * [Pool Creation](https://github.com/groksmith/helios-contracts/wiki/Pool-Creation)
-* [FDT](https://github.com/groksmith/helios-contracts/wiki/FundsDistributionToken-(FDT,-ERC2222))
+
 
 ### Inspiration
 * [Maple Finance](https://github.com/groksmith/helios-contracts/wiki/Inspired-by-Maple-Finance)
