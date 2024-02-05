@@ -1,36 +1,28 @@
-# HeliosGlobals UML Class Diagram
+<details>
+  <summary>HeliosGlobals</summary>
 
-
-```plaintext
-+------------------------+
-| <<  Smart Contract  >> |
-|    HeliosGlobals       |
-+------------------------+
+|    HeliosGlobals.sol     |
+| ------ |
+| `STATE`              |
 | - protocolPaused: bool |
 | - isValidPoolFactory: mapping(address => bool) |
 | - isValidLiquidityAsset: mapping(address => bool) |
 | - isValidLiquidityLockerFactory: mapping(address => bool) |
-+------------------------+
-| <<      state         >>|
 | - USER_ROLE: bytes32   |
-+------------------------+
-| <<      event         >>|
+| `EVENTS`              |
 | - ProtocolPaused(bool: _pause) |
 | - Initialized()        |
 | - LiquidityAssetSet(asset: _asset, decimals: uint256, symbol: string, valid: bool) |
 | - ValidPoolFactorySet(poolFactory: address, valid: bool) |
 | - ValidLiquidityLockerFactorySet(liquidityLockerFactory: address, valid: bool) |
-+------------------------+
-| <<  constructor  >>    |
+| `CONSTRUCTOR`        |
 | + HeliosGlobals(_admin: address) |
-+------------------------+
-| <<    external    >>   |
+| `EXTERNALS`           |
 | + isAdmin(_account: address): bool |
 | + setProtocolPause(_pause: bool): external |
 | + setValidPoolFactory(_poolFactory: address, _valid: bool): external |
 | + setValidLiquidityLockerFactory(_liquidityLockerFactory: address, _valid: bool): external |
 | + setLiquidityAsset(_asset: address, _valid: bool): external |
-+------------------------+
-| <<  modifiers  >>      |
-| - onlyAdmin(): modifier|
-+------------------------+
+| `MODIFIERS`          |
+| - onlyAdmin(): modifier |
+</details>
